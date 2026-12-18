@@ -48,7 +48,7 @@ I’m **Fatima Jawad**, an Artificial Intelligence undergraduate in Islamabad, P
 **Data & Developer Tools**
 
 ![SQLite](https://img.shields.io/badge/SQLite-Database-FF007F?style=for-the-badge&logo=sqlite&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-7B2CBF?style=for-the-badge&logo= sqlalchemy&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-7B2CBF?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Version%20Control-00F5D4?style=for-the-badge&logo=git&logoColor=white)
 
 ## Featured Builds
