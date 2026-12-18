@@ -16,7 +16,7 @@
 
 I am a **BS Artificial Intelligence sophomore at the National University of Technology (NUTECH), Islamabad** (2025–2029), building applied AI systems that connect models, data, and usable products. I was an **AI/ML Intern at Teerop Private Limited**, where my work included document OCR, resume screening, and interview tools.
 
-I earned a **Grade 1 result in the Pakistan round** of the **Alibaba Cloud AI Hackathon 2026** and served as a **Team Lead and Galactic Problem Solver** at the **NASA Space Apps Challenge 2026**. Across my projects, I focus on GenAI and retrieval pipelines, computer vision and OCR, assistive AI, and practical ML systems.
+I received a **Grade 1 result** at the **Alibaba Cloud AI Hackathon Pakistan 2026** and served as a **Team Lead and Galactic Problem Solver** at the **NASA Space Apps Challenge 2026**. Across my projects, I focus on GenAI and retrieval pipelines, computer vision and OCR, assistive AI, and practical ML systems.
 
 ## Neon Contribution Snake
 
