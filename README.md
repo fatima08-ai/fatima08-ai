@@ -46,16 +46,11 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
 
 ## Milestones
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top" align="center"><strong>01 / EDUCATION</strong><br /><br />BS Artificial Intelligence<br />NUTECH, Islamabad · 2025–2029</td>
-    <td width="50%" valign="top" align="center"><strong>02 / INDUSTRY</strong><br /><br />Former AI/ML Intern<br />Teerop Private Limited</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center"><strong>03 / HACKATHON</strong><br /><br />Grade 1<br />Alibaba Cloud AI Hackathon Pakistan 2026</td>
-    <td width="50%" valign="top" align="center"><strong>04 / NASA SPACE APPS</strong><br /><br />Team Lead · Galactic Problem Solver<br />NASA Space Apps Challenge 2026</td>
-  </tr>
-</table>
+| **01 / EDUCATION** | **02 / INDUSTRY** |
+|:---:|:---:|
+| **BS Artificial Intelligence**<br />NUTECH, Islamabad · 2025–2029 | **Former AI/ML Intern**<br />Teerop Private Limited |
+| **03 / HACKATHON** | **04 / NASA SPACE APPS** |
+| **Grade 1**<br />Alibaba Cloud AI Hackathon Pakistan 2026 | **Team Lead · Galactic Problem Solver**<br />NASA Space Apps Challenge 2026 |
 
 <div align="center">
   <img src="./assets/neon-divider.svg" alt="" width="100%" />
