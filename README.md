@@ -46,11 +46,9 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
 
 ## Milestones
 
-| **01 / EDUCATION** | **02 / INDUSTRY** |
-|:---:|:---:|
-| **BS Artificial Intelligence**<br />NUTECH, Islamabad · 2025–2029 | **Former AI/ML Intern**<br />Teerop Private Limited |
-| **03 / HACKATHON** | **04 / NASA SPACE APPS** |
-| **Grade 1**<br />Alibaba Cloud AI Hackathon Pakistan 2026 | **Team Lead · Galactic Problem Solver**<br />NASA Space Apps Challenge 2026 |
+<div align="center">
+  <img src="./assets/profile-milestones.svg" alt="Fatima's milestones: BS Artificial Intelligence at NUTECH, former AI/ML Intern at Teerop, Grade 1 at the Alibaba Cloud AI Hackathon Pakistan 2026, and NASA Space Apps Team Lead and Galactic Problem Solver" width="100%" />
+</div>
 
 <div align="center">
   <img src="./assets/neon-divider.svg" alt="" width="100%" />

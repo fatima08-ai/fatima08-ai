@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Fatima Jawad — milestones</title>
+  <desc id="description">Education, industry experience, hackathon recognition, and NASA Space Apps role.</desc>
+  <defs>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f5d4"/>
+      <stop offset=".5" stop-color="#7b2cbf"/>
+      <stop offset="1" stop-color="#ff007f"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17122b"/>
+      <stop offset="1" stop-color="#0d111b"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <path d="M58 31H1142" stroke="#55416f" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M58 31H1142" stroke="url(#rail)" stroke-width="2" stroke-dasharray="54 1030" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="0;-1084" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="34" cy="31" r="4" fill="#00f5d4" filter="url(#glow)">
+    <animate attributeName="cx" values="34;1166;34" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g>
+      <rect x="14" y="52" width="278" height="268" rx="18" fill="url(#panel)" stroke="#00f5d4" stroke-opacity=".68" stroke-width="1.5"/>
+      <circle cx="153" cy="31" r="8" fill="#0d111b" stroke="#00f5d4" stroke-width="3"/>
+      <circle cx="153" cy="31" r="3" fill="#00f5d4" filter="url(#glow)">
+        <animate attributeName="r" values="3;5;3" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="153" y="100" text-anchor="middle" fill="#00f5d4" font-size="13" font-weight="700" letter-spacing="2">01 / EDUCATION</text>
+      <path d="M48 119H258" stroke="#00f5d4" stroke-opacity=".34"/>
+      <text x="153" y="164" text-anchor="middle" fill="#f3f0fa" font-size="19" font-weight="700">BS Artificial Intelligence</text>
+      <text x="153" y="201" text-anchor="middle" fill="#d2cddd" font-size="16">NUTECH, Islamabad</text>
+      <text x="153" y="231" text-anchor="middle" fill="#a9a3bb" font-size="14">2025 — 2029</text>
+      <circle cx="254" cy="286" r="2" fill="#00f5d4"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="270" cy="286" r="2" fill="#00f5d4"><animate attributeName="opacity" values=".25;1;.25" begin=".35s" dur="2.8s" repeatCount="indefinite"/></circle>
+    </g>
+    <g>
+      <rect x="314" y="52" width="278" height="268" rx="18" fill="url(#panel)" stroke="#7b2cbf" stroke-opacity=".8" stroke-width="1.5"/>
+      <circle cx="453" cy="31" r="8" fill="#0d111b" stroke="#7b2cbf" stroke-width="3"/>
+      <circle cx="453" cy="31" r="3" fill="#c69cff" filter="url(#glow)">
+        <animate attributeName="r" values="3;5;3" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="453" y="100" text-anchor="middle" fill="#c69cff" font-size="13" font-weight="700" letter-spacing="2">02 / INDUSTRY</text>
+      <path d="M348 119H558" stroke="#7b2cbf" stroke-opacity=".48"/>
+      <text x="453" y="164" text-anchor="middle" fill="#f3f0fa" font-size="19" font-weight="700">Former AI/ML Intern</text>
+      <text x="453" y="201" text-anchor="middle" fill="#d2cddd" font-size="16">Teerop Private Limited</text>
+      <text x="453" y="231" text-anchor="middle" fill="#a9a3bb" font-size="14">Applied AI / Machine Learning</text>
+      <circle cx="554" cy="286" r="2" fill="#c69cff"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="570" cy="286" r="2" fill="#c69cff"><animate attributeName="opacity" values=".25;1;.25" begin=".35s" dur="3s" repeatCount="indefinite"/></circle>
+    </g>
+    <g>
+      <rect x="614" y="52" width="278" height="268" rx="18" fill="url(#panel)" stroke="#ff007f" stroke-opacity=".78" stroke-width="1.5"/>
+      <circle cx="753" cy="31" r="8" fill="#0d111b" stroke="#ff007f" stroke-width="3"/>
+      <circle cx="753" cy="31" r="3" fill="#ff72b5" filter="url(#glow)">
+        <animate attributeName="r" values="3;5;3" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="753" y="100" text-anchor="middle" fill="#ff72b5" font-size="13" font-weight="700" letter-spacing="2">03 / HACKATHON</text>
+      <path d="M648 119H858" stroke="#ff007f" stroke-opacity=".45"/>
+      <text x="753" y="164" text-anchor="middle" fill="#f3f0fa" font-size="20" font-weight="700">Grade 1</text>
+      <text x="753" y="201" text-anchor="middle" fill="#d2cddd" font-size="15">Alibaba Cloud AI</text>
+      <text x="753" y="226" text-anchor="middle" fill="#d2cddd" font-size="15">Hackathon Pakistan · 2026</text>
+      <circle cx="854" cy="286" r="2" fill="#ff72b5"><animate attributeName="opacity" values=".25;1;.25" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="870" cy="286" r="2" fill="#ff72b5"><animate attributeName="opacity" values=".25;1;.25" begin=".35s" dur="2.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <g>
+      <rect x="914" y="52" width="272" height="268" rx="18" fill="url(#panel)" stroke="#00b8a9" stroke-opacity=".8" stroke-width="1.5"/>
+      <circle cx="1050" cy="31" r="8" fill="#0d111b" stroke="#00b8a9" stroke-width="3"/>
+      <circle cx="1050" cy="31" r="3" fill="#64fff0" filter="url(#glow)">
+        <animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1050" y="100" text-anchor="middle" fill="#64fff0" font-size="13" font-weight="700" letter-spacing="2">04 / NASA SPACE APPS</text>
+      <path d="M948 119H1152" stroke="#00b8a9" stroke-opacity=".48"/>
+      <text x="1050" y="164" text-anchor="middle" fill="#f3f0fa" font-size="20" font-weight="700">Team Lead</text>
+      <text x="1050" y="201" text-anchor="middle" fill="#d2cddd" font-size="15">Galactic Problem Solver</text>
+      <text x="1050" y="226" text-anchor="middle" fill="#a9a3bb" font-size="14">NASA Space Apps Challenge · 2026</text>
+      <circle cx="1148" cy="286" r="2" fill="#64fff0"><animate attributeName="opacity" values=".25;1;.25" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="1164" cy="286" r="2" fill="#64fff0"><animate attributeName="opacity" values=".25;1;.25" begin=".35s" dur="2.9s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>
