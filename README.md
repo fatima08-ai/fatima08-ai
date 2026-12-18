@@ -14,6 +14,8 @@
 
 <br /><br />
 
+<a href="#boot-sequence">BOOT SEQUENCE</a> &nbsp;·&nbsp;
+<a href="#profile-bot">PROFILE BOT</a> &nbsp;·&nbsp;
 <a href="#selected-work">SELECTED WORK</a> &nbsp;·&nbsp;
 <a href="#technology">TECHNOLOGY</a> &nbsp;·&nbsp;
 <a href="#github">GITHUB</a>
@@ -33,6 +35,30 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
 | GenAI & retrieval | Vision & document AI | Applied ML |
 |---|---|---|
 | RAG pipelines, LLM-backed tools, and evidence-grounded answers | OCR, image preprocessing, and voice-first visual assistance | Anomaly detection, risk ranking, and candidate relevance |
+
+<div align="center">
+  <img src="./assets/neon-divider.svg" alt="" width="100%" />
+</div>
+
+## Boot Sequence
+
+<div align="center">
+  <img src="./assets/profile-terminal.svg" alt="Terminal-inspired snapshot of Fatima's AI focus areas and project-building approach" width="100%" />
+</div>
+
+<p align="center"><sub>A terminal-inspired profile snapshot — visual, not an interactive shell.</sub></p>
+
+<div align="center">
+  <img src="./assets/neon-divider.svg" alt="" width="100%" />
+</div>
+
+## Profile Bot
+
+<div align="center">
+  <img src="./assets/profile-bot.svg" alt="Static chatbot-style profile guide describing Fatima's applied AI work" width="100%" />
+</div>
+
+<p align="center"><sub>A chatbot-style introduction — a static design, not a live assistant.</sub></p>
 
 <div align="center">
   <img src="./assets/neon-divider.svg" alt="" width="100%" />
