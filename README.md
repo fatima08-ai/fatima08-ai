@@ -54,7 +54,6 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/fatima08-ai/PyroSight">01 / PyroSight</a></h3>
-      <a href="https://github.com/fatima08-ai/PyroSight"><img src="https://img.shields.io/github/stars/fatima08-ai/PyroSight?style=flat-square&amp;color=7B2CBF&amp;label=stars" alt="PyroSight stars" /></a>
       <p>Ranks NASA microgravity combustion investigations and makes habitat risk, evidence, and data gaps explorable in a full-stack scientific dashboard.</p>
       <img src="https://img.shields.io/badge/Next.js-0D0221?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
       <img src="https://img.shields.io/badge/FastAPI-008B8B?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
@@ -62,7 +61,6 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/fatima08-ai/ai_accessibility_assistant">02 / AI Accessibility Assistant</a></h3>
-      <a href="https://github.com/fatima08-ai/ai_accessibility_assistant"><img src="https://img.shields.io/github/stars/fatima08-ai/ai_accessibility_assistant?style=flat-square&amp;color=7B2CBF&amp;label=stars" alt="AI Accessibility Assistant stars" /></a>
       <p>A voice-first Android assistant for scene understanding, English and Urdu text reading, object and currency recognition, and medicine-label workflows.</p>
       <img src="https://img.shields.io/badge/Android-0D0221?style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android" />
       <img src="https://img.shields.io/badge/Kotlin-FF007F?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" />
@@ -72,7 +70,6 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/fatima08-ai/resume_screening">03 / Resume Screening</a></h3>
-      <a href="https://github.com/fatima08-ai/resume_screening"><img src="https://img.shields.io/github/stars/fatima08-ai/resume_screening?style=flat-square&amp;color=7B2CBF&amp;label=stars" alt="Resume Screening stars" /></a>
       <p>Turns resume review into a recruiter workflow with AI relevance scoring, deterministic fallbacks, candidate tracking, interview prompts, and reports.</p>
       <img src="https://img.shields.io/badge/Python-0D0221?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/Streamlit-7B2CBF?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
@@ -80,7 +77,6 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/fatima08-ai/certificate-ocr-system">04 / Certificate OCR System</a></h3>
-      <a href="https://github.com/fatima08-ai/certificate-ocr-system"><img src="https://img.shields.io/github/stars/fatima08-ai/certificate-ocr-system?style=flat-square&amp;color=7B2CBF&amp;label=stars" alt="Certificate OCR System stars" /></a>
       <p>An end-to-end certificate extraction pipeline with image cleanup, OCR, field validation, batch handling, saved results, and Excel export.</p>
       <img src="https://img.shields.io/badge/FastAPI-008B8B?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/Tesseract-7B2CBF?style=flat-square&amp;logo=tesseract&amp;logoColor=white" alt="Tesseract OCR" />
@@ -137,12 +133,9 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fatima08-ai&amp;show_icons=true&amp;bg_color=0D0221&amp;title_color=00F5D4&amp;text_color=FFFFFF&amp;icon_color=FF007F&amp;border_color=7B2CBF" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=fatima08-ai&amp;background=0D0221&amp;ring=00F5D4&amp;fire=FF007F&amp;currStreakLabel=00F5D4&amp;sideLabels=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=FFFFFF&amp;stroke=7B2CBF" alt="GitHub contribution streak" />
+<p align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=fatima08-ai&amp;show_icons=true&amp;bg_color=0D0221&amp;title_color=00F5D4&amp;text_color=FFFFFF&amp;icon_color=FF007F&amp;border_color=7B2CBF" alt="GitHub statistics" /> <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=fatima08-ai&amp;background=0D0221&amp;ring=00F5D4&amp;fire=FF007F&amp;currStreakLabel=00F5D4&amp;sideLabels=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=FFFFFF&amp;stroke=7B2CBF" alt="GitHub contribution streak" /></p>
 
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatima08-ai&amp;layout=compact&amp;langs_count=8&amp;bg_color=0D0221&amp;title_color=00F5D4&amp;text_color=FFFFFF&amp;border_color=7B2CBF" alt="Most-used programming languages" />
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatima08-ai&amp;layout=compact&amp;langs_count=8&amp;bg_color=0D0221&amp;title_color=00F5D4&amp;text_color=FFFFFF&amp;border_color=7B2CBF" alt="Most-used programming languages" /></p>
 
 </div>
 
