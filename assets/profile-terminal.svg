@@ -18,12 +18,21 @@
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f5d4" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00f5d4" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff007f" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <rect x="1" y="1" width="1198" height="448" rx="22" fill="url(#frame)" stroke="#7b2cbf" stroke-opacity=".65" stroke-width="2"/>
   <rect x="2" y="2" width="1196" height="446" rx="21" fill="url(#grid)"/>
   <path d="M2 62H1198" stroke="#6b6281" stroke-opacity=".45"/>
   <rect x="2" y="2" width="1196" height="60" rx="21" fill="#ffffff" fill-opacity=".035"/>
   <path d="M2 42v20h1196V42" fill="#ffffff" fill-opacity=".035"/>
+  <rect x="14" y="65" width="1172" height="2" rx="1" fill="url(#scan)" opacity=".55">
+    <animate attributeName="y" values="66;445;66" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".08;.5;.08" dur="8s" repeatCount="indefinite"/>
+  </rect>
   <circle cx="34" cy="32" r="7" fill="#ff5f57"/>
   <circle cx="59" cy="32" r="7" fill="#febc2e"/>
   <circle cx="84" cy="32" r="7" fill="#28c840"/>
@@ -60,10 +69,14 @@
     <text x="858" y="268" fill="#827b96">→</text>
     <text x="890" y="268" fill="#eeeaf6">make the result usable</text>
   </g>
-  <rect x="56" y="364" width="1088" height="1" fill="url(#accent)" opacity=".7"/>
+  <path d="M56 364H1144" stroke="url(#accent)" stroke-opacity=".42" stroke-width="1"/>
+  <path d="M56 364H1144" stroke="#00f5d4" stroke-opacity=".75" stroke-width="2" stroke-dasharray="54 1034" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="0;-1088" dur="5s" repeatCount="indefinite"/>
+  </path>
   <text x="56" y="405" fill="#00f5d4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">$ status</text>
   <text x="145" y="405" fill="#d8d2e7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">research → reliable, human-centered AI systems</text>
   <rect x="574" y="389" width="10" height="20" rx="2" fill="#ff007f" filter="url(#glow)">
-    <animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;.12;1" dur=".9s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="20;16;20" dur=".9s" repeatCount="indefinite"/>
   </rect>
 </svg>

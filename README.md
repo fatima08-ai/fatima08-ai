@@ -14,9 +14,13 @@
 
 <br /><br />
 
-<a href="#boot-sequence">BOOT SEQUENCE</a> &nbsp;·&nbsp;
-<a href="#profile-bot">PROFILE BOT</a> &nbsp;·&nbsp;
+<a href="#about">ABOUT</a> &nbsp;·&nbsp;
+<a href="#milestones">MILESTONES</a> &nbsp;·&nbsp;
+<a href="#boot-sequence">TERMINAL</a> &nbsp;·&nbsp;
+<a href="#profile-bot">PROFILE BOT</a>
+<br />
 <a href="#selected-work">SELECTED WORK</a> &nbsp;·&nbsp;
+<a href="#build-principles">BUILD PRINCIPLES</a> &nbsp;·&nbsp;
 <a href="#technology">TECHNOLOGY</a> &nbsp;·&nbsp;
 <a href="#github">GITHUB</a>
 
@@ -40,13 +44,28 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
   <img src="./assets/neon-divider.svg" alt="" width="100%" />
 </div>
 
+## Milestones
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center"><strong>01 / EDUCATION</strong><br /><br />BS Artificial Intelligence<br />NUTECH, Islamabad · 2025–2029</td>
+    <td width="50%" valign="top" align="center"><strong>02 / INDUSTRY</strong><br /><br />Former AI/ML Intern<br />Teerop Private Limited</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><strong>03 / HACKATHON</strong><br /><br />Grade 1<br />Alibaba Cloud AI Hackathon Pakistan 2026</td>
+    <td width="50%" valign="top" align="center"><strong>04 / NASA SPACE APPS</strong><br /><br />Team Lead · Galactic Problem Solver<br />NASA Space Apps Challenge 2026</td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/neon-divider.svg" alt="" width="100%" />
+</div>
+
 ## Boot Sequence
 
 <div align="center">
   <img src="./assets/profile-terminal.svg" alt="Terminal-inspired snapshot of Fatima's AI focus areas and project-building approach" width="100%" />
 </div>
-
-<p align="center"><sub>A terminal-inspired profile snapshot — visual, not an interactive shell.</sub></p>
 
 <div align="center">
   <img src="./assets/neon-divider.svg" alt="" width="100%" />
@@ -55,10 +74,8 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
 ## Profile Bot
 
 <div align="center">
-  <img src="./assets/profile-bot.svg" alt="Static chatbot-style profile guide describing Fatima's applied AI work" width="100%" />
+  <img src="./assets/profile-bot.svg" alt="Chat-style profile panel introducing Fatima's applied AI work" width="100%" />
 </div>
-
-<p align="center"><sub>A chatbot-style introduction — a static design, not a live assistant.</sub></p>
 
 <div align="center">
   <img src="./assets/neon-divider.svg" alt="" width="100%" />
@@ -110,6 +127,16 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <img src="./assets/neon-divider.svg" alt="" width="100%" />
+</div>
+
+## Build Principles
+
+| **01 / Evidence first** | **02 / End to end** | **03 / Human centered** |
+|:---:|:---:|:---:|
+| Ground AI answers in sources and make the reasoning inspectable. | Connect models, data, interfaces, and useful outputs into complete workflows. | Design for real people and real constraints, including accessibility. |
 
 <div align="center">
   <img src="./assets/neon-divider.svg" alt="" width="100%" />
