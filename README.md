@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D0221,45:7B2CBF,80:FF007F,100:00F5D4&amp;height=230&amp;section=header&amp;text=Fatima%20Jawad&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=twinkling&amp;desc=BS%20AI%20Sophomore%20%7C%20GenAI%20%26%20Computer%20Vision%20Builder&amp;descAlignY=60&amp;descSize=18" alt="Fatima Jawad — AI, GenAI and Computer Vision" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D0221,45:7B2CBF,80:FF007F,100:00F5D4&amp;height=230&amp;section=header&amp;text=Fatima%20Jawad&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=twinkling&amp;desc=BS%20AI%20Sophomore%20%7C%20GenAI%20and%20Computer%20Vision%20Builder&amp;descAlignY=60&amp;descSize=18" alt="Fatima Jawad — AI, GenAI and Computer Vision" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;duration=3200&amp;pause=1000&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+End-to-End+GenAI+%26+LLM+Pipelines;Engineering+Computer+Vision+%26+OCR+Systems;Alibaba+Cloud+AI+Hackathon+Pakistan+%7C+Grade+1+Result;NASA+Space+Apps+Galactic+Problem+Solver" alt="GenAI, computer vision, hackathon and NASA Space Apps" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;duration=3200&amp;pause=1000&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+End-to-End+GenAI+%26+LLM+Pipelines;Engineering+Computer+Vision+%26+OCR+Systems;Alibaba+Cloud+AI+Hackathon+Pakistan+%7C+Grade+1;NASA+Space+Apps+Galactic+Problem+Solver" alt="GenAI, computer vision, hackathon and NASA Space Apps" />
 
 <br /><br />
 
@@ -16,7 +16,7 @@
 
 I am a **BS Artificial Intelligence sophomore at the National University of Technology (NUTECH), Islamabad** (2025–2029), building applied AI systems that connect models, data, and usable products. I was an **AI/ML Intern at Teerop Private Limited**, where my work included document OCR, resume screening, and interview tools.
 
-I received a **Grade 1 result** at the **Alibaba Cloud AI Hackathon Pakistan 2026** and served as a **Team Lead and Galactic Problem Solver** at the **NASA Space Apps Challenge 2026**. Across my projects, I focus on GenAI and retrieval pipelines, computer vision and OCR, assistive AI, and practical ML systems.
+I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026** and served as a **Team Lead and Galactic Problem Solver** at the **NASA Space Apps Challenge 2026**. Across my projects, I focus on GenAI and retrieval pipelines, computer vision and OCR, assistive AI, and practical ML systems.
 
 ## Neon Contribution Snake
 
@@ -73,7 +73,7 @@ I received a **Grade 1 result** at the **Alibaba Cloud AI Hackathon Pakistan 202
 
 <div align="center">
 
-<strong>Alibaba Cloud AI Hackathon Pakistan 2026</strong> · Grade 1 result
+<strong>Alibaba Cloud AI Hackathon Pakistan 2026</strong> · Grade 1
 <br />
 <strong>NASA Space Apps Challenge 2026</strong> · Team Lead &amp; Galactic Problem Solver
 
