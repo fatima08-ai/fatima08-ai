@@ -46,7 +46,7 @@ I received **Grade 1** at the **Alibaba Cloud AI Hackathon Pakistan 2026**. At t
 
 ## Milestones
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top" align="center"><strong>01 / EDUCATION</strong><br /><br />BS Artificial Intelligence<br />NUTECH, Islamabad · 2025–2029</td>
     <td width="50%" valign="top" align="center"><strong>02 / INDUSTRY</strong><br /><br />Former AI/ML Intern<br />Teerop Private Limited</td>
