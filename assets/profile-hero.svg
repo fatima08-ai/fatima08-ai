@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Fatima Jawad — Applied AI</title>
+  <desc id="description">Artificial intelligence, GenAI, computer vision, and applied machine learning.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0221"/>
+      <stop offset="0.56" stop-color="#17133B"/>
+      <stop offset="1" stop-color="#24103D"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F5D4"/>
+      <stop offset="0.48" stop-color="#7B2CBF"/>
+      <stop offset="1" stop-color="#FF007F"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#7B2CBF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7B2CBF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#C9C4FF" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="28" fill="url(#grid)"/>
+  <ellipse cx="980" cy="145" rx="310" ry="220" fill="url(#aura)">
+    <animate attributeName="opacity" values="0.55;0.9;0.55" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+  <path d="M720 0C860 70 920 180 1200 215V300H850C980 205 880 105 720 0Z" fill="#FF007F" opacity="0.07"/>
+  <path d="M0 245C250 190 420 300 700 225S1040 90 1200 128" fill="none" stroke="url(#neon)" stroke-opacity="0.28" stroke-width="1.5"/>
+  <path d="M0 260C240 206 440 312 720 239S1040 106 1200 143" fill="none" stroke="url(#neon)" stroke-opacity="0.16" stroke-width="1"/>
+
+  <circle cx="850" cy="78" r="3" fill="#00F5D4" filter="url(#glow)">
+    <animate attributeName="cy" values="78;66;78" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1040" cy="212" r="2.5" fill="#FF007F" filter="url(#glow)">
+    <animate attributeName="cx" values="1040;1060;1040" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="770" cy="225" r="2" fill="#C5A3FF">
+    <animate attributeName="cy" values="225;214;225" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="64" y="58" width="5" height="166" rx="2.5" fill="url(#neon)"/>
+  <text x="94" y="132" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">FATIMA JAWAD</text>
+  <text x="98" y="174" fill="#00F5D4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="4">ARTIFICIAL INTELLIGENCE</text>
+  <text x="98" y="211" fill="#D9D5E8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="1.2">GenAI  /  Computer Vision  /  Applied ML</text>
+
+  <g transform="translate(948 54)">
+    <rect width="188" height="38" rx="19" fill="#0D0221" fill-opacity="0.76" stroke="#00F5D4" stroke-opacity="0.62"/>
+    <circle cx="20" cy="19" r="4" fill="#00F5D4" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="24" fill="#E9E7F2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">RESEARCH TO PRODUCT</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="27" fill="none" stroke="url(#neon)" stroke-opacity="0.48"/>
+</svg>

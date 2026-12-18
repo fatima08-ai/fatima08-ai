@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="Animated neon divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="0.28" stop-color="#00F5D4"/>
+      <stop offset="0.62" stop-color="#7B2CBF"/>
+      <stop offset="0.9" stop-color="#FF007F"/>
+      <stop offset="1" stop-color="#FF007F" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-20%" y="-100%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+  <path d="M12 18H1188" stroke="#7B2CBF" stroke-opacity="0.28" stroke-width="1"/>
+  <path d="M12 18H1188" stroke="url(#line)" stroke-width="2" stroke-dasharray="150 1050" filter="url(#soft-glow)" opacity="0.75">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1200" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <circle cy="18" r="3" fill="#00F5D4">
+    <animate attributeName="cx" from="12" to="1188" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="18" r="2.5" fill="#FF007F">
+    <animate attributeName="cx" from="1188" to="12" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.85;0.15" dur="11s" repeatCount="indefinite"/>
+  </circle>
+</svg>
